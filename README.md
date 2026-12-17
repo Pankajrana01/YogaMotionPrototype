@@ -6,11 +6,7 @@ This project explores how motion, depth, video, and intuitive interactions can t
 
 ## 📱 App Preview
 
-<a href="https://postimg.cc/3yyYxqyc" target="_blank"><img src="https://i.postimg.cc/3yyYxqyc/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29"></a><br><br>
-<a href="https://postimg.cc/5YLJwFS3" target="_blank"><img src="https://i.postimg.cc/5YLJwFS3/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34"></a><br><br>
-<a href="https://postimg.cc/5YLJwFSS" target="_blank"><img src="https://i.postimg.cc/5YLJwFSS/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45"></a><br><br>
-<a href="https://postimg.cc/Q91DpWJQ" target="_blank"><img src="https://i.postimg.cc/Q91DpWJQ/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54"></a><br><br>
-<a href="https://postimg.cc/LYLSzZ38" target="_blank"><img src="https://i.postimg.cc/LYLSzZ38/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58"></a><br><br>
+<a href="https://postimg.cc/3yyYxqyc" target="_blank"><img src="https://i.postimg.cc/3yyYxqyc/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29"></a> <a href="https://postimg.cc/5YLJwFS3" target="_blank"><img src="https://i.postimg.cc/5YLJwFS3/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34"></a> <a href="https://postimg.cc/5YLJwFSS" target="_blank"><img src="https://i.postimg.cc/5YLJwFSS/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45"></a> <a href="https://postimg.cc/Q91DpWJQ" target="_blank"><img src="https://i.postimg.cc/Q91DpWJQ/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54"></a> <a href="https://postimg.cc/LYLSzZ38" target="_blank"><img src="https://i.postimg.cc/LYLSzZ38/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58"></a> 
 
 ## ✨ Key Features
 
