@@ -1,4 +1,4 @@
-https://i.postimg.cc/DZcqrYMB/1789134610809-e-2147483647-v-beta-t-HTeyw02Cws-Mcrm-KW3d-Qu8a-Il-D4-AKVs-L7Gx-Zfzkk-Bmg.jpg
+https://lnkd.in/p/gKRtSYjc
 
 Built a new SwiftUI wellness prototype focused on immersive motion and video experiences. 🧘‍♂️
  
