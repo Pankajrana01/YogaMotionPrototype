@@ -6,11 +6,11 @@ This project explores how motion, depth, video, and intuitive interactions can t
 
 ## 📱 App Preview
 
-\<p align="center">   \<img src="[https://i.postimg.cc/3yyYxqyc/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29.png](https://i.postimg.cc/3yyYxqyc/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29.png)" width="48%" alt="Floating Wellness Preview 1"/>   \<img src="[https://i.postimg.cc/5YLJwFS3/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34.png](https://i.postimg.cc/5YLJwFS3/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34.png)" width="48%" alt="Floating Wellness Preview 2"/> \</p>
-
-\<p align="center">   \<img src="[https://i.postimg.cc/5YLJwFSS/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45.png](https://i.postimg.cc/5YLJwFSS/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45.png)" width="48%" alt="Floating Wellness Preview 3"/>   \<img src="[https://i.postimg.cc/Q91DpWJQ/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54.png](https://i.postimg.cc/Q91DpWJQ/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54.png)" width="48%" alt="Floating Wellness Preview 4"/> \</p>
-
-\<p align="center">   \<img src="[https://i.postimg.cc/LYLSzZ38/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58.png](https://i.postimg.cc/LYLSzZ38/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58.png)" width="48%" alt="Floating Wellness Preview 5"/> \</p>
+<a href="https://postimg.cc/3yyYxqyc" target="_blank"><img src="https://i.postimg.cc/3yyYxqyc/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-29"></a><br><br>
+<a href="https://postimg.cc/5YLJwFS3" target="_blank"><img src="https://i.postimg.cc/5YLJwFS3/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-34"></a><br><br>
+<a href="https://postimg.cc/5YLJwFSS" target="_blank"><img src="https://i.postimg.cc/5YLJwFSS/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-45"></a><br><br>
+<a href="https://postimg.cc/Q91DpWJQ" target="_blank"><img src="https://i.postimg.cc/Q91DpWJQ/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-54"></a><br><br>
+<a href="https://postimg.cc/LYLSzZ38" target="_blank"><img src="https://i.postimg.cc/LYLSzZ38/Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58.png" alt="Simulator-Screenshot-i-Phone-17-Pro-2026-12-17-at-18-30-58"></a><br><br>
 
 ## ✨ Key Features
 
